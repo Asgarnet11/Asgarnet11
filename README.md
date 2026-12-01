@@ -21,7 +21,7 @@ Currently interning as a Software Engineer (Prakom) at **BPVP Kendari** and co-f
 
 ### Selected Work
 
-- [**Teman Curhat AI**](https://github.com/Asgarnet11/Teman-Curhat-AI) — An AI chatbot built with Python, Streamlit, and the Gemini API, offering a conversational space for emotional support. Actively maintained and under continuous development.
+- [**Teman Curhat AI**](https://github.com/Asgarnet11/Teman-Curhat-AI) — An AI chatbot built with Python, Streamlit, and the Gemini API, offering a conversational space for emotional support. actively maintained and under continuous development.
 - [**Go StarterPack**](https://github.com/Asgarnet11/StarterPack-Golang-ByAsgar) — A reusable REST API starter kit in Go, structured with clean architecture to speed up the setup of new backend projects.
 - [**Web Desa**](https://github.com/Asgarnet11/web-desa) — Village information and portal web application built with Laravel and Blade.
 - [**My Portfolio**](https://github.com/Asgarnet11/my-portfolio) — Personal developer portfolio built with React and TypeScript. · [Live](https://asgarnet.vercel.app)
