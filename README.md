@@ -53,11 +53,11 @@ Currently interning as a Software Engineer (Prakom) at **BPVP Kendari** and co-f
 ### Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
+- Dec 1, 2026: pushed 1 commit to [Asgarnet11/Asgarnet11](https://github.com/Asgarnet11/Asgarnet11).
 - Nov 29, 2026: pushed 1 commit to [Asgarnet11/my-portfolio](https://github.com/Asgarnet11/my-portfolio).
 - Nov 28, 2026: pushed 1 commit to [Asgarnet11/Undangan-Dark](https://github.com/Asgarnet11/Undangan-Dark).
 - Nov 28, 2026: pushed 1 commit to [Asgarnet11/my-portfolio](https://github.com/Asgarnet11/my-portfolio).
 - Nov 27, 2026: pushed 1 commit to [Asgarnet11/Undangan-Dark](https://github.com/Asgarnet11/Undangan-Dark).
-- Nov 29, 2026: pushed 1 commit to [Asgarnet11/A2-Top-Up](https://github.com/Asgarnet11/A2-Top-Up).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
